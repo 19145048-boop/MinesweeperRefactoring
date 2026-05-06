@@ -1,5 +1,5 @@
 
-#Student Number: ________
+#Student Number: 19145048
 #import random
 
 # criticism: the prefix board is redundant

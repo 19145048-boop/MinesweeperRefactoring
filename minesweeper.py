@@ -1,5 +1,5 @@
 
-# Student Number: ________
+# Student Number: 19145048
 
 # criticism: the four inputs have no validation at the moment
 def get_int(text):
